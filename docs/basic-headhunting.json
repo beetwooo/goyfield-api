@@ -1,17 +1,17 @@
 {
   "Basic Headhunting": {
-    "Total Users": 7920,
-    "Total Pulls": 780557,
-    "Oroberyl Spent": 390278500,
+    "Total Users": 7922,
+    "Total Pulls": 780746,
+    "Oroberyl Spent": 390373000,
     "6-Star": {
       "Rate": "1.659%",
-      "Count": 12951,
+      "Count": 12953,
       "Median Pity": 42,
       "Won": null
     },
     "5-Star": {
       "Rate": "13.405%",
-      "Count": 104631
+      "Count": 104658
     }
   }
 }
