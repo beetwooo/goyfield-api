@@ -1,17 +1,17 @@
 {
   "New Horizons Headhunting": {
-    "Total Users": 5095,
-    "Total Pulls": 192130,
+    "Total Users": 5096,
+    "Total Pulls": 192160,
     "Oroberyl Spent": null,
     "6-Star": {
       "Rate": "2.630%",
-      "Count": 5053,
+      "Count": 5054,
       "Median Pity": 40,
       "Won": null
     },
     "5-Star": {
       "Rate": "12.607%",
-      "Count": 24222
+      "Count": 24226
     }
   }
 }
